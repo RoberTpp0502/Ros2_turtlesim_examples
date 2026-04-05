@@ -1,0 +1,1 @@
+Added a doc with basic info of how to use Turtlesim and some packages, is in Ro-to be easy for u give it to an AI to give u a fine explanation and the commands.
